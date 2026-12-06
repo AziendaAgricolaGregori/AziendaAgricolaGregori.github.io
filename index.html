@@ -2,9 +2,10 @@
 <html lang="it">
 <head>
     <script type="text/javascript" src="https://embeds.iubenda.com/widgets/8191baa1-6145-4c2b-8026-093ebac7e9ee.js"></script>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L7XHKBTZZ1"></script>
-    <script>
+    
+    <!-- Google tag (gtag.js) - Bloccato preventivamente fino al consenso iubenda -->
+    <script type="text/plain" class="_iub_cs_activate" async data-suppressedsrc="https://www.googletagmanager.com/gtag/js?id=G-L7XHKBTZZ1"></script>
+    <script type="text/plain" class="_iub_cs_activate">
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
@@ -14,16 +15,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Azienda Agricola Gregori | Produzione Latte</title>
-    <!-- Importazione Font Moderni -->
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital@1&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
     
     <style>
-        /* Scorrimento fluido per tutta la pagina */
         html {
             scroll-behavior: smooth;
         }
 
-        /* Variabili Colori */
         :root {
             --dark-green: #2B422C;
             --light-bg: #F4F3EF;
@@ -32,12 +29,11 @@
             --text-light: #FFFFFF;
         }
 
-        /* Reset base */
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Montserrat', sans-serif;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         }
 
         body {
@@ -51,7 +47,6 @@
             scroll-margin-top: 70px;
         }
 
-        /* Navbar Semplice e Responsiva */
         nav {
             background-color: rgba(255, 255, 255, 0.95);
             padding: 0.8rem 5%;
@@ -94,7 +89,6 @@
             color: var(--accent-color);
         }
 
-        /* Hero Section con Slideshow */
         .hero {
             position: relative;
             height: 100vh;
@@ -188,7 +182,6 @@
             border-color: var(--text-light);
         }
 
-        /* Banner in evidenza B2B */
         .announcement-banner {
             background-color: var(--dark-green);
             color: var(--text-light);
@@ -197,7 +190,7 @@
         }
 
         .announcement-banner h2 {
-            font-family: 'Lora', serif;
+            font-family: 'Georgia', 'Times New Roman', serif;
             font-style: italic;
             font-size: 2.2rem;
             margin-bottom: 1.5rem;
@@ -231,7 +224,6 @@
             color: var(--dark-green);
         }
 
-        /* Griglia Valori/Produzione */
         .values-section {
             padding: 5rem 5%;
             text-align: center;
@@ -268,7 +260,6 @@
             transform: scale(1.05);
         }
 
-        /* Didascalia e sovrapposizione animata */
         .grid-item .overlay {
             position: absolute;
             bottom: 0;
@@ -299,13 +290,11 @@
             color: #E0E0E0;
         }
 
-        /* Effetto al passaggio del mouse */
         .grid-item:hover .overlay p {
             opacity: 1;
             max-height: 100px;
         }
 
-        /* Sezione Divisa (Testo - Mappa) */
         .split-section {
             display: flex;
             flex-wrap: wrap;
@@ -347,7 +336,6 @@
             min-height: 400px;
         }
 
-        /* Footer */
         footer {
             background-color: #1A1A1A;
             color: #ccc;
@@ -377,7 +365,6 @@
             color: var(--accent-color);
         }
 
-        /* Adattamenti specifici per schermi molto piccoli */
         @media (max-width: 600px) {
             nav {
                 flex-direction: column;
@@ -402,7 +389,6 @@
 </head>
 <body>
 
-    <!-- Navigazione -->
     <nav>
         <div class="logo">Azienda Agricola Gregori</div>
         <ul>
@@ -414,14 +400,12 @@
         </ul>
     </nav>
 
-    <!-- Banner in evidenza B2B -->
     <section class="announcement-banner" id="avviso-b2b">
         <h2>Ricerca Partner e Caseifici</h2>
         <p>Attualmente stiamo cercando caseifici, latterie o aziende del settore agroalimentare interessate all'acquisto all'ingrosso del nostro latte fresco. Offriamo un prodotto di qualità superiore, tracciabile e proveniente da allevamenti rispettosi del benessere animale.</p>
         <a href="#contatti" class="btn-light" id="btn-fornitura">Contattaci per una fornitura</a>
     </section>
 
-    <!-- Hero con Slideshow -->
     <header class="hero" id="home">
         <div class="slideshow">
             <div class="slide active" style="background-image: url('img/img9.webp');"></div>
@@ -438,7 +422,6 @@
         </div>
     </header>
 
-    <!-- Griglia Produzione -->
     <section class="values-section" id="produzione">
         <h2>La nostra eccellenza</h2>
         
@@ -474,7 +457,6 @@
         </div>
     </section>
 
-    <!-- Chi Siamo & Mappa -->
     <section class="split-section" id="chi-siamo">
         <div class="split-content">
             <h2>L'Impegno della nostra Famiglia</h2>
@@ -488,7 +470,8 @@
         
         <div class="split-map">
             <iframe 
-                src="https://www.google.com/maps?q=Via+Presso+68,+Sale+Marasino+BS&output=embed" 
+                class="_iub_cs_activate"
+                data-suppressedsrc="https://www.google.com/maps?q=Via+Presso+68,+Sale+Marasino+BS&output=embed" 
                 allowfullscreen="" 
                 loading="lazy" 
                 referrerpolicy="no-referrer-when-downgrade">
@@ -496,12 +479,11 @@
         </div>
     </section>
 
-    <!-- Footer / Contatti -->
     <footer id="contatti">
-        <h4>Azienda Agricola Gregori</h4>
-        <p>Via presso 68, Sale Marasino (BS)</p>
+        <h4>Azienda Agricola Gregori di [Nome Cognome Titolare]</h4>
+        <p>Via Presso 68, 25057 Sale Marasino (BS) – P.IVA: [Inserisci P.IVA]</p>
         <p>
-            Email: <a href="mailto:info.aziendaagricolagregori@gmail.com" id="link-email">info.aziendaagricolagregori@gmail.com</a> | 
+            Email: <a href="mailto:info.aziendaagricolagregori@gmail.com" id="link-email">info.aziendaagricolagregori@gmail.com</a>
         </p>
         <p>
             <a href="https://www.iubenda.com/privacy-policy/69287393" class="iubenda-white iubenda-noiframe iubenda-embed" title="Privacy Policy ">Privacy Policy</a><script type="text/javascript">(function (w,d) {var loader = function () {var s = d.createElement("script"), tag = d.getElementsByTagName("script")[0]; s.src="https://cdn.iubenda.com/iubenda.js"; tag.parentNode.insertBefore(s,tag);}; if(w.addEventListener){w.addEventListener("load", loader, false);}else if(w.attachEvent){w.attachEvent("onload", loader);}else{w.onload = loader;}})(window, document);</script>
@@ -511,9 +493,7 @@
         <p><small>© 2026 Azienda Agricola Gregori. Tutti i diritti riservati.</small></p>
     </footer>
 
-    <!-- SCRIPT PER LO SCORRIMENTO IMMAGINI E TRACCIAMENTO EVENTI -->
     <script>
-        // Slideshow
         const slides = document.querySelectorAll('.slide');
         let currentSlide = 0;
 
@@ -523,23 +503,16 @@
             slides[currentSlide].classList.add('active');
         }, 5000);
 
-        // Tracciamento eventi importanti su Google Analytics (gtag.js)
         document.getElementById('btn-fornitura').addEventListener('click', () => {
-            gtag('event', 'click_richiesta_fornitura', {
-                azione: 'CTA Banner B2B'
-            });
+            if (typeof gtag === 'function') {
+                gtag('event', 'click_richiesta_fornitura', { azione: 'CTA Banner B2B' });
+            }
         });
 
         document.getElementById('link-email').addEventListener('click', () => {
-            gtag('event', 'contatto_email', {
-                metodo_contatto: 'email'
-            });
-        });
-
-        document.getElementById('link-whatsapp').addEventListener('click', () => {
-            gtag('event', 'contatto_whatsapp', {
-                metodo_contatto: 'whatsapp'
-            });
+            if (typeof gtag === 'function') {
+                gtag('event', 'contatto_email', { metodo_contatto: 'email' });
+            }
         });
     </script>
 
