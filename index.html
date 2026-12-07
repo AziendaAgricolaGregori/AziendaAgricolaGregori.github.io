@@ -61,11 +61,20 @@
         }
 
         nav .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
             font-weight: 700;
             font-size: 1rem;
             color: var(--dark-green);
             text-transform: uppercase;
             letter-spacing: 1px;
+        }
+
+        nav .logo img {
+            height: 40px;        /* Regola questa altezza per rimpicciolire il logo (es. 35px o 40px) */
+            width: 40px;         /* Mantiene il logo quadrato/circolare */
+            object-fit: contain; /* Evita che l'immagine venga distorta */
         }
 
         nav ul {
@@ -370,29 +379,16 @@
                 flex-direction: column;
                 padding: 0.6rem 1rem;
                 gap: 0.5rem;
-                nav .logo img {
-                   height: 28px;
             }
             nav ul {
                 gap: 0.8rem;
                 justify-content: center;
             }
             nav .logo {
-    display: flex;
-    align-items: center; /* Allinea verticalmente logo e testo */
-    gap: 0.7rem;         /* Spazio tra il logo e la scritta */
-    font-weight: 700;
-    font-size: 1rem;
-    color: var(--dark-green);
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-nav .logo img {
-    height: 36px;        /* Altezza del logo (puoi aumentarla o diminuirla a piacere) */
-    width: auto;         /* Mantiene le proporzioni originali senza deformarlo */
-    object-fit: contain;
-}
+                font-size: 0.9rem;
+            }
+            nav .logo img {
+                height: 28px;
             }
             nav a {
                 font-size: 0.7rem;
